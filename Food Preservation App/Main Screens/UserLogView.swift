@@ -8,13 +8,11 @@
 import SwiftUI
 
 struct UserLogView: View {
-    @State private var itemNAME = ""
+    
     @State private var foods = Foods()
+    @State private var itemNAME = ""
     @State private var logDATE = Date()
     @State private var calendar = Date()
-
-
-    
     
     var body: some View {
         ZStack {
@@ -38,7 +36,7 @@ struct UserLogView: View {
                 VStack {
                     Text("Add New Produce")
                         .font(.custom("Helvetica Light", size: 20))
-                    TextField("Item Name" , text:$itemNAME)
+                    TextField("Item Name" , text:$foods.itemName)
                         .font(.custom("Helvetica Light", size: 15))
                         .padding()
                     Canvas { context, size in
