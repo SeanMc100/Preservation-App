@@ -2,6 +2,9 @@ import SwiftUI
 import Playgrounds
 
 struct ContentView: View {
+    
+    @Environment(UserLog.self) private var userLog
+        
     var body: some View {
         ZStack {
             Color(red: 246 / 255, green: 251/255, blue: 244/255)
@@ -12,7 +15,7 @@ struct ContentView: View {
                     HStack {
                         Spacer()
                         Button("Button", systemImage: "plus.circle.fill") {
-                            
+                            AddItem()
                         }
                         .padding(.trailing,30)
                         .labelStyle(.iconOnly)
@@ -36,12 +39,44 @@ struct ContentView: View {
                         Spacer()
                     }
                     
-                    ScrollView {
-                        ForEach(0...4, id: \.self) { index in
-                            LogItem()
+                        List(
+                            content: {
+                                ForEach(userLog.foods, id: \.self) { food in
+                                        ZStack {
+                                                HStack {
+                                                    
+                                                    RoundedRectangle(cornerRadius: 14)
+                                                        .fill(.gray)
+                                                        .frame(width: 65, height: 65)
+                                                    
+                                                    VStack(alignment: .leading){
+                                                        
+                                                        Text(food.itemName)
+                                                            .bold()
+                                                            .font(.title3)
+                                                            .padding(.top, 6)
+                                                        
+                                                        HStack {
+                                                            Text("Log date")
+                                                            Text("•")
+                                                            Text("Shelf Life")
+                                                        }
+                                                        
+                                                        
+                                                        Text("\(food.logDATE)")
+                                                        
+                                                        Spacer()
+                                                    }
+                                                    .frame(height: 50)
+                                                    
+                                                    Spacer()
+                                                }
+                                                .frame(maxWidth: .infinity)
+                                    }
+                                }
                         }
-                    }
-                }
+                    )
+            }
                 //            .safeAreaInset(edge: .bottom) {
                 
                 Button {
@@ -58,8 +93,17 @@ struct ContentView: View {
             }
         }
     }
+    
+    func AddItem() {
+        
+        var newFood = Foods(itemName: "Food")
+        
+        userLog.foods.append(newFood)
+        
+    }
 }
 
 #Preview {
     ContentView()
+        .environment(UserLog.preview)
 }

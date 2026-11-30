@@ -8,6 +8,8 @@
 import SwiftUI
 
 struct LogItem: View {
+    @Environment(UserLog.self) var userLog
+    
     var body: some View {
         
         ZStack {

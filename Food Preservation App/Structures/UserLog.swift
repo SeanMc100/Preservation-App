@@ -17,7 +17,7 @@ class UserLog {
 }
 
 struct Foods: Hashable {
-    let itemName: String = ""
+    let itemName: String
     var fresh: Bool = false
     var frozen: Bool = false
     var cooked: Bool = false
@@ -25,3 +25,19 @@ struct Foods: Hashable {
     var preserved: Bool = false
     let preservationType: String = ""
 }
+
+
+#if DEBUG
+extension UserLog {
+    static var preview: UserLog {
+        let log = UserLog()
+        log.foods = [
+            Foods(itemName: "Carrot"),
+            Foods(itemName: "Strawberry"),
+            Foods(itemName: "Blueberries")
+
+        ]
+        return log
+    }
+}
+#endif
