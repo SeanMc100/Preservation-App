@@ -6,6 +6,8 @@
 //
 
 
+import Foundation
+
 class UserLog {
     let itemName: String = ""
     var fresh: Bool = false

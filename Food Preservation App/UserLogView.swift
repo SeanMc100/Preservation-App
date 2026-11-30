@@ -56,5 +56,5 @@ struct UserLogView: View {
 }
 
 #Preview {
-    UserLogView(userlog: UserLog)
+    UserLogView(userlog: UserLog())
 }

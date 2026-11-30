@@ -39,27 +39,29 @@ struct ContentView: View {
                     }
                 }
             }
-    
-           // Spacer()
+//            .safeAreaInset(edge: .bottom) {
                 
-//                RoundedRectangle(cornerRadius: 28)
-//                    .frame(width: 350, height: 70)
-        
-        Button("Tap") {
-            
-        }
-        .buttonStyle(.bordered)
+                // Spacer()
+                
+                //                RoundedRectangle(cornerRadius: 28)
+                //                    .frame(width: 350, height: 70)
+                
+                Button {
+                    
+                } label: {
+                    Text("Learn to Preserve")
+                        .frame(height: 40)
+                }
+                .buttonStyle(.borderedProminent)
+                .tint(.blue)
+                .buttonSizing(.flexible)
+                .frame(maxWidth:350)
+//            }
 
             
                 
         }
     }
-
-
-
-//#Preview {
-//    ContentView()
-//}
 
 #Preview {
     ContentView()
