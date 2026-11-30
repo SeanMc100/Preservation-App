@@ -7,8 +7,16 @@
 
 
 import Foundation
+import Observation
 
+@Observable
 class UserLog {
+
+    var foods: [Foods] = []
+    
+}
+
+struct Foods: Hashable {
     let itemName: String = ""
     var fresh: Bool = false
     var frozen: Bool = false
