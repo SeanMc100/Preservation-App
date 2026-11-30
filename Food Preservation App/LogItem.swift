@@ -13,13 +13,13 @@ struct LogItem: View {
         ZStack {
             
             RoundedRectangle(cornerRadius: 18)
-                .fill(.gray)
+                .fill(.white)
                 .frame(width: 350, height: 88)
             
             HStack {
                 
                 RoundedRectangle(cornerRadius: 14)
-                    .fill(.white)
+                    .fill(.gray)
                     .frame(width: 65, height: 65)
                     .padding(.leading, 35)
                 
