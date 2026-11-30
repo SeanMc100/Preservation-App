@@ -15,7 +15,7 @@ struct ContentView: View {
                     HStack {
                         Spacer()
                         Button("Button", systemImage: "plus.circle.fill") {
-                            AddItem()
+//                            AddItem()
                         }
                         .padding(.trailing,30)
                         .labelStyle(.iconOnly)

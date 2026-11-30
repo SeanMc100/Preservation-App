@@ -17,7 +17,7 @@ class UserLog {
 }
 
 struct Foods: Hashable {
-    let itemName: String
+    var itemName: String = ""
     var fresh: Bool = false
     var frozen: Bool = false
     var cooked: Bool = false
