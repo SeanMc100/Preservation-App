@@ -4,6 +4,7 @@ import Playgrounds
 struct ContentView: View {
     
     @Environment(UserLog.self) private var userLog
+    @State private var showingSheet = false
         
     var body: some View {
         ZStack {
@@ -15,7 +16,10 @@ struct ContentView: View {
                     HStack {
                         Spacer()
                         Button("Button", systemImage: "plus.circle.fill") {
-//                            AddItem()
+                            showingSheet = true
+                        }
+                        .sheet(isPresented: $showingSheet) {
+                            UserLogView()
                         }
                         .padding(.trailing,30)
                         .labelStyle(.iconOnly)
@@ -94,13 +98,6 @@ struct ContentView: View {
         }
     }
     
-    func AddItem() {
-        
-        var newFood = Foods(itemName: "Food")
-        
-        userLog.foods.append(newFood)
-        
-    }
 }
 
 #Preview {
