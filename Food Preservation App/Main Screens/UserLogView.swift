@@ -10,6 +10,8 @@ import SwiftUI
 struct UserLogView: View {
     @State private var itemNAME = ""
     @State var userlog = UserLog()
+    @State private var logDATE = Date()
+    
     
         var body: some View {
             ZStack {
@@ -49,6 +51,24 @@ struct UserLogView: View {
                     Toggle("Cooked?" , isOn: $userlog.cooked)
                         .font(.custom("Helvetica Light", size: 20))
                         .padding()
+                    DatePicker (
+                        "Log Date",
+                        selection: $logDATE ,
+                        displayedComponents: [.hourAndMinute]
+                    )
+                    
+                    
+                    TextField("Type of Preservation" , text:$itemNAME)
+                        .font(.custom("Helvetica Light", size: 15))
+                        .padding()
+                    Canvas { context, size in
+                        var path = Path()
+                        path.move(to: CGPoint (x: 16, y: 0))
+                        path.addLine(to: CGPoint(x: size.width - 16, y: 0))
+                        context.stroke(path, with: .color(.black), lineWidth: 6)
+                        
+                    }
+                    
                 }
           
             }
