@@ -8,10 +8,24 @@
 import SwiftUI
 
 struct Learn2Preserve: View {
+    @State private var searchItem = ""
+    
     var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+        VStack {
+            HStack {
+                TextField("Search Food...", text: $searchItem)
+                Image(systemName: "magnifyingglass")
+            }
+            .padding()
+            .clipShape(RoundedRectangle(cornerRadius: 12))
+            Button("Freezing") {
+            }
+            .buttonStyle(.borderedProminent)
+            .controlSize(.extraLarge)
+            }
+        }
     }
-}
+
 
 #Preview {
     Learn2Preserve()
