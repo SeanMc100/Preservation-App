@@ -83,16 +83,17 @@ struct ContentView: View {
             }
                 //            .safeAreaInset(edge: .bottom) {
                 
-                Button {
-                    
-                } label: {
-                    Text("Learn to Preserve")
-                        .frame(height: 40)
-                }
-                .buttonStyle(.borderedProminent)
-                .tint(Color(red: 255/255, green: 138/255, blue: 31/255))
-                .buttonSizing(.flexible)
-                .frame(maxWidth:350)
+                
+//                Button {
+//                    
+//                } label: {
+//                    Text("Learn to Preserve")
+//                        .frame(height: 40)
+//                }
+//                .buttonStyle(.borderedProminent)
+//                .tint(Color(red: 255/255, green: 138/255, blue: 31/255))
+//                .buttonSizing(.flexible)
+//                .frame(maxWidth:350)
                 //            }
             }
         }

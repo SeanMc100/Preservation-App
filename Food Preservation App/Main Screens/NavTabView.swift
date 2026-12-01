@@ -10,17 +10,18 @@ import SwiftUI
 struct NavTabView: View {
     var body: some View {
               TabView {
+                  
+                  ContentView()
+                    .tabItem {
+                        Image(systemName: "house")
+                        Text("Home")
+                    }
+
                   Learn2Preserve()
             
                   .tabItem {
                       Image(systemName: "leaf")
                       Text("Learn")
-                  }
-
-                FreezingView()
-                  .tabItem {
-                      Image(systemName: "house")
-                      Text("Home")
                   }
 
                   NavigationStack {
@@ -43,5 +44,5 @@ struct NavTabView: View {
     
 
 #Preview {
-    NavTabView()
+    NavTabView().environment(UserLog())
 }
