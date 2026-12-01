@@ -116,7 +116,7 @@ struct UserLogView: View {
         
         func AddItem() {
             
-            var newFood = Foods(itemName: "Food")
+            var newFood = Foods(itemName: foods.itemName)
             
             userLog.foods.append(newFood)
             
