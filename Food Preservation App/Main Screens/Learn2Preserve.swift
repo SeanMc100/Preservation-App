@@ -33,7 +33,7 @@ struct Learn2Preserve: View {
         }
     }
     var body: some View {
-        
+        NavigationStack {
             ZStack {
                 Color(
                     red: 246.0 / 255.0,
@@ -116,7 +116,8 @@ struct Learn2Preserve: View {
                     }
                     
                     
-                    Button {
+                    NavigationLink{
+                        PicklingView()
                     } label: {
                         Text("Pickling")
                             .font(.system(size: 50, weight: .heavy, design: .rounded))
@@ -133,9 +134,10 @@ struct Learn2Preserve: View {
                             .clipShape(RoundedRectangle(cornerRadius: 30))
                     }
                     
-                    
-                    Button {
+                    NavigationLink{
+                        JarringView ()
                     } label: {
+                        
                         Text("Jarring")
                             .font(.system(size: 50, weight: .heavy, design: .rounded))
                             .foregroundStyle(.black)
@@ -151,6 +153,7 @@ struct Learn2Preserve: View {
                             .clipShape(RoundedRectangle(cornerRadius: 30))
                     }
                     
+                    
                     Spacer()
                 }
                 .padding(.horizontal, 20)
@@ -159,7 +162,7 @@ struct Learn2Preserve: View {
         }
         
     }
-
+}
 
 #Preview {
     Learn2Preserve()

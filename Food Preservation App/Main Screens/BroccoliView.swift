@@ -90,8 +90,10 @@ struct BroccoliView: View {
                 .padding(.top, 10)
             }
         }
+      
+        }
     }
-}
+
 #Preview {
     BroccoliView()
 }

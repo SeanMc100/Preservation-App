@@ -10,29 +10,25 @@ import SwiftUI
 struct NavTabView: View {
     var body: some View {
               TabView {
-
-                  NavigationStack {
-                      Learn2Preserve()
-                  }
+                  Learn2Preserve()
+            
                   .tabItem {
                       Image(systemName: "leaf")
                       Text("Learn")
                   }
 
-                  NavigationStack {
-                      Text("User Log")
-                  }
+                FreezingView()
                   .tabItem {
-                      Image(systemName: "book")
-                      Text("User Log")
+                      Image(systemName: "house")
+                      Text("Home")
                   }
 
                   NavigationStack {
                       Text("Check the Fridge")
                   }
                   .tabItem {
-                      Image(systemName: "checkmark.circle")
-                      Text("Check the Fridge")
+                      Image(systemName: "archivebox")
+                      Text("User Log")
                   }
               }
               .tint(
