@@ -45,17 +45,38 @@ struct BroccoliFreezeView: View {
                     Text(" What You Need")
                         .font(.headline)
                         .foregroundStyle(.green)
-                    Text(" Blahvnufjdkbnkgfnbjgknvfdkjbnjgkfvnfj ")
-                    Text("2.vdnsjkfb ngfjbknjdvnbjfdsbnjkbvjfdksbvfj")
+                    Text("• Blahvnufjdkbnkgfnbjgknvfdkjbnjgkf ")
+                    Text("• vdnsjkfb ngfjbknjdvnbjfdsbnjkbvjfd")
+                    Text("•snfj ngfjbknjdvnbjfdsbnjkbvjfdksbvfj")
+                }
+                .padding()
+                .background(RoundedRectangle(cornerRadius: 12) .fill(Color.white))
+                VStack {
+                    Text("How To")
+                        .font(.headline)
+                        .foregroundStyle(.green)
+                    Text("1. Blahvnufjdkbnkgfnbjgknvfdkjbnjg ")
+                    Text("2.vdnsjkfb ngfjbknjdvnbjfd")
                     Text("3.asnfj ngfjbknjdvnbjfdsbnjkbvjfdksbvfj")
                 }
                 .padding()
                 .background(RoundedRectangle(cornerRadius: 12) .fill(Color.white))
-
+               
+                Button {
+               
+                               } label: {
+                                   Text("Add to Log")
+                                       .frame(height: 40)
+                               }
+                               .buttonStyle(.borderedProminent)
+                               .tint(Color(red: 255/255, green: 138/255, blue: 31/255))
+                               .buttonSizing(.flexible)
+                               .frame(maxWidth:350)
+                                           }
             }
         }
     }
-}
+
 #Preview {
     BroccoliFreezeView()
 }
