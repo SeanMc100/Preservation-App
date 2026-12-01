@@ -71,6 +71,9 @@ struct UserLogView: View {
                         Toggle("Cooked?" , isOn: $foods.cooked)
                             .font(.custom("Helvetica Light", size: 20))
                             .padding()
+                        Text ("Set A Reminder")
+                            .font(.custom("Helvetica Bold", size: 20))
+                            .padding()
                         DatePicker(
                             "Start Date",
                             selection: $calendar,
