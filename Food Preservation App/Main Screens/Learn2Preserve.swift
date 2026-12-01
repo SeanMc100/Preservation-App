@@ -77,8 +77,14 @@ struct Learn2Preserve: View {
                         
                           if !searchItem.isEmpty {
                               ForEach(filteredFoods) { food in
-                                  Button {
-                                      searchItem = food.itemName
+                                  NavigationLink {
+                                      if food.itemName == "Broccoli" {
+                                          BroccoliView ()
+                                      } else {
+                                          Text(food.itemName)
+                                      }
+//                                  Button {
+//                                      searchItem = food.itemName
                                   } label: {
                                       Text(food.itemName)
                                           .foregroundStyle(.black)
