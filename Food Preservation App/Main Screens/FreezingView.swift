@@ -145,6 +145,7 @@ struct FreezingView: View {
                 }
             Spacer()
             }
+        
         }
     }
 
