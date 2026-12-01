@@ -11,6 +11,6 @@ enum PreservationMethod {
     
     case frozen
     case pickled
-    case canned
+    case jarred
     
 }

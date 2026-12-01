@@ -28,17 +28,17 @@ struct UserLogView: View {
                         
                         Text("Add New Produce")
                             .font(.custom("Helvetica Light", size: 20))
-                            .padding(.trailing, 30)
+                            .padding(.trailing, 100)
 
-                        Button("Button", systemImage: "plus.circle.fill")
-                        {
-                            AddItem()
-                        }
-                        .padding(.trailing,5)
-                        .labelStyle(.iconOnly)
-                        .font(.largeTitle)
-                        .foregroundStyle(Color(red: 255/255, green: 138/255, blue: 31/255))
-                        
+//                        Button("Button", systemImage: "plus.circle.fill")
+//                        {
+//                            AddItem()
+//                        }
+//                        .padding(.trailing,5)
+//                        .labelStyle(.iconOnly)
+//                        .font(.largeTitle)
+//                        .foregroundStyle(Color(red: 255/255, green: 138/255, blue: 31/255))
+//                        
                         
                     }
                     .padding(.trailing,30)
