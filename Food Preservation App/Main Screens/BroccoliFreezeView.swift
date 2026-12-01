@@ -30,7 +30,7 @@ struct BroccoliFreezeView: View {
         
                 Image("HomeBanner")
                 
-                Text ("Broccoli")
+                Text ("Tomatoes")
                     .font(.custom("Helvetica", size: 25))
                 VStack {
                     Text(" Definition")

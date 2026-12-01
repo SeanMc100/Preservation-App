@@ -15,4 +15,7 @@ struct Food: Hashable {
 
 }
 
+//PreservationMethod(
+//    id: Foods(frozen: <#T##Bool#>)
+//)
 

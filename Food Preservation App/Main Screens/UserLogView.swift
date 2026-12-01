@@ -15,6 +15,8 @@ struct UserLogView: View {
         @State private var itemNAME = ""
         @State private var logDATE = Date()
         @State private var calendar = Date()
+        @Environment(\.dismiss) private var dismiss
+
     
     
         
@@ -38,7 +40,7 @@ struct UserLogView: View {
 //                        .labelStyle(.iconOnly)
 //                        .font(.largeTitle)
 //                        .foregroundStyle(Color(red: 255/255, green: 138/255, blue: 31/255))
-//                        
+
                         
                     }
                     .padding(.trailing,30)
@@ -97,6 +99,10 @@ struct UserLogView: View {
                         .frame(height: 1)
                         Button {
                             
+                            if foods.itemName != "" {
+                                AddItem()
+                                dismiss()
+                            }
                         } label: {
                             Text("Add Item")
                                 .frame(height: 40)
@@ -116,7 +122,7 @@ struct UserLogView: View {
         
         func AddItem() {
             
-            var newFood = Foods(itemName: foods.itemName)
+            var newFood = Foods(itemName: foods.itemName, fresh: foods.fresh)
             
             userLog.foods.append(newFood)
             

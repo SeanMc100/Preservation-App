@@ -9,91 +9,93 @@ import SwiftUI
 
 struct BroccoliView: View {
     var body: some View {
-        ZStack {
-            
-            Color(
-                red: 246.0 / 255.0,
-                green: 251.0 / 255.0,
-                blue: 244.0 / 255.0
-            )
-            .ignoresSafeArea()
-            
-            VStack(spacing: 20) {
+        NavigationStack {
+            ZStack {
                 
-                Text("Tomatoes")
-                    .font(.system(size: 50, weight: .black, design: .rounded))
-                    .foregroundStyle( Color(
-                        red: 255.0 / 255.0,
-                        green: 138.0 / 255.0,
-                        blue: 31.0 / 255.0
-                    ))
+                Color(
+                    red: 246.0 / 255.0,
+                    green: 251.0 / 255.0,
+                    blue: 244.0 / 255.0
+                )
+                .ignoresSafeArea()
                 
-                    .offset(x: -2, y: 0)
-                    .padding()
-                
-                Button {
-                } label: {
-                    Text("Freeze It!")
-                        .font(.system(size: 30, weight: .heavy, design: .rounded))
-                        .foregroundStyle(.black)
-                        .frame(maxWidth: 250)
-                        .frame(height: 150)
-                        .background(
-                            Color(
-                                red: 255.0 / 255.0,
-                                green: 138.0 / 255.0,
-                                blue: 31.0 / 255.0
+                VStack(spacing: 20) {
+                    
+                    Text("Tomatoes")
+                        .font(.system(size: 50, weight: .black, design: .rounded))
+                        .foregroundStyle( Color(
+                            red: 255.0 / 255.0,
+                            green: 138.0 / 255.0,
+                            blue: 31.0 / 255.0
+                        ))
+                    
+                        .offset(x: -2, y: 0)
+                        .padding()
+                    
+                    NavigationLink {
+                        BroccoliFreezeView ()
+                    } label: {
+                        Text("Freeze It!")
+                            .font(.system(size: 30, weight: .heavy, design: .rounded))
+                            .foregroundStyle(.black)
+                            .frame(maxWidth: 250)
+                            .frame(height: 150)
+                            .background(
+                                Color(
+                                    red: 255.0 / 255.0,
+                                    green: 138.0 / 255.0,
+                                    blue: 31.0 / 255.0
+                                )
                             )
-                        )
-                        .clipShape(RoundedRectangle(cornerRadius: 30))
-                }
-                
-                
-                Button {
-                } label: {
-                    Text("Pickle It!")
-                        .font(.system(size: 30, weight: .heavy, design: .rounded))
-                        .foregroundStyle(.black)
-                        .frame(maxWidth: 250)
-                        .frame(height: 150)
-                        .background(
-                            Color(
-                                red: 255.0 / 255.0,
-                                green: 138.0 / 255.0,
-                                blue: 31.0 / 255.0
+                            .clipShape(RoundedRectangle(cornerRadius: 30))
+                    }
+                    
+                    
+                    Button {
+                    } label: {
+                        Text("Pickle It!")
+                            .font(.system(size: 30, weight: .heavy, design: .rounded))
+                            .foregroundStyle(.black)
+                            .frame(maxWidth: 250)
+                            .frame(height: 150)
+                            .background(
+                                Color(
+                                    red: 255.0 / 255.0,
+                                    green: 138.0 / 255.0,
+                                    blue: 31.0 / 255.0
+                                )
                             )
-                        )
-                        .clipShape(RoundedRectangle(cornerRadius: 30))
-                }
-                
-                .padding(.horizontal, 20)
-                .padding(.top, 10)
-                
-                Button {
-                } label: {
-                    Text("Jar It!")
-                        .font(.system(size: 30, weight: .heavy, design: .rounded))
-                        .foregroundStyle(.black)
-                        .frame(maxWidth: 250)
-                        .frame(height: 150)
-                        .background(
-                            Color(
-                                red: 255.0 / 255.0,
-                                green: 138.0 / 255.0,
-                                blue: 31.0 / 255.0
+                            .clipShape(RoundedRectangle(cornerRadius: 30))
+                    }
+                    
+                    .padding(.horizontal, 20)
+                    .padding(.top, 10)
+                    
+                    Button {
+                    } label: {
+                        Text("Jar It!")
+                            .font(.system(size: 30, weight: .heavy, design: .rounded))
+                            .foregroundStyle(.black)
+                            .frame(maxWidth: 250)
+                            .frame(height: 150)
+                            .background(
+                                Color(
+                                    red: 255.0 / 255.0,
+                                    green: 138.0 / 255.0,
+                                    blue: 31.0 / 255.0
+                                )
                             )
-                        )
-                        .clipShape(RoundedRectangle(cornerRadius: 30))
+                            .clipShape(RoundedRectangle(cornerRadius: 30))
+                    }
+                    
+                    .padding(.horizontal, 20)
+                    .padding(.top, 10)
                 }
-                
-                .padding(.horizontal, 20)
-                .padding(.top, 10)
             }
-        }
-      
+            
         }
     }
-
+}
 #Preview {
     BroccoliView()
 }
