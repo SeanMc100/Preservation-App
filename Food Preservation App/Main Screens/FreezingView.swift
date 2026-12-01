@@ -21,7 +21,7 @@ struct FreezingView: View {
             VStack(spacing: 20) {
 
                 Text("Freeze It!")
-                    .font(.system(size: 34, weight: .black, design: .rounded))
+                    .font(.system(size: 50, weight: .black, design: .rounded))
                        .foregroundStyle( Color(
                           red: 255.0 / 255.0,
                           green: 138.0 / 255.0,
@@ -35,7 +35,7 @@ struct FreezingView: View {
                     Button {
                     } label: {
                         Text("Tomatoes")
-                            .font(.custom("Helvetica", size: 22))
+                            .font(.system(size: 20, weight: .heavy, design: .rounded))
                             .foregroundStyle(.black)
                             .frame(maxWidth: 250)
                             .frame(height: 150)
@@ -53,7 +53,7 @@ struct FreezingView: View {
                     Button {
                     } label: {
                         Text("Carrots")
-                            .font(.custom("Helvetica", size: 22))
+                            .font(.system(size: 20, weight: .heavy, design: .rounded))
                             .foregroundStyle(.black)
                             .frame(maxWidth: 250)
                             .frame(height: 150)
@@ -73,7 +73,7 @@ struct FreezingView: View {
                     Button {
                     } label: {
                         Text("Strawberry")
-                            .font(.custom("Helvetica", size: 22))
+                            .font(.system(size: 20, weight: .heavy, design: .rounded))
                             .foregroundStyle(.black)
                             .frame(maxWidth: 250)
                             .frame(height: 150)
@@ -89,7 +89,7 @@ struct FreezingView: View {
                     Button {
                     } label: {
                         Text("Blueberries")
-                            .font(.custom("Helvetica", size: 22))
+                            .font(.system(size: 20, weight: .heavy, design: .rounded))
                             .foregroundStyle(.black)
                             .frame(maxWidth: 250)
                             .frame(height: 150)
@@ -109,7 +109,7 @@ struct FreezingView: View {
                     Button {
                     } label: {
                         Text("Apples")
-                            .font(.custom("Helvetica", size: 22))
+                            .font(.system(size: 20, weight: .heavy, design: .rounded))
                             .foregroundStyle(.black)
                             .frame(maxWidth: 250)
                             .frame(height: 150)
@@ -125,7 +125,7 @@ struct FreezingView: View {
                     Button {
                     } label: {
                         Text("Pears")
-                            .font(.custom("Helvetica", size: 22))
+                            .font(.system(size: 20, weight: .heavy, design: .rounded))
                             .foregroundStyle(.black)
                             .frame(maxWidth: 250)
                             .frame(height: 150)
@@ -143,6 +143,7 @@ struct FreezingView: View {
                 .padding(.horizontal, 20)
                 .padding(.top, 10)
                 }
+            Spacer()
             }
         }
     }

@@ -53,7 +53,7 @@ struct Learn2Preserve: View {
                                 blue: 31.0 / 255.0
                             ))
                              
-                             .offset(x: -2, y: 0)
+//                             .offset(x: -2, y: 0)
              
                       VStack(spacing: 0) {
                           HStack {
@@ -83,8 +83,7 @@ struct Learn2Preserve: View {
                                       } else {
                                           Text(food.itemName)
                                       }
-//                                  Button {
-//                                      searchItem = food.itemName
+
                                   } label: {
                                       Text(food.itemName)
                                           .foregroundStyle(.black)
@@ -106,9 +105,9 @@ struct Learn2Preserve: View {
                           FreezingView()
                       }label: {
                           Text("Freezing")
-                              .font(.custom("Helvetica", size: 22))
+                              .font(.system(size: 50, weight: .heavy, design: .rounded))
                               .foregroundStyle(.black)
-                              .frame(maxWidth: 250)
+                              .frame(maxWidth: 450)
                               .frame(height: 150)
                               .background(
                                   Color(
@@ -124,9 +123,10 @@ struct Learn2Preserve: View {
                       Button {
                       } label: {
                           Text("Pickling")
-                              .font(.custom("Helvetica", size: 22))
+                              .font(.system(size: 50, weight: .heavy, design: .rounded))
+//                              .font(.custom("Helvetica", size: 45))
                               .foregroundStyle(.black)
-                              .frame(maxWidth: 250)
+                              .frame(maxWidth: 450)
                               .frame(height: 150)
                               .background(
                                   Color(
@@ -142,9 +142,9 @@ struct Learn2Preserve: View {
                       Button {
                       } label: {
                           Text("Jarring")
-                              .font(.custom("Helvetica", size: 22))
+                              .font(.system(size: 50, weight: .heavy, design: .rounded))
                               .foregroundStyle(.black)
-                              .frame(maxWidth: 250)
+                              .frame(maxWidth: 450)
                               .frame(height: 150)
                               .background(
                                   Color(
@@ -162,7 +162,9 @@ struct Learn2Preserve: View {
                   .padding(.top, 10)
               }
           }
+      
       }
+   
     }
 
 #Preview {

@@ -21,7 +21,7 @@ struct BroccoliView: View {
             VStack(spacing: 20) {
                 
                 Text("Broccoli")
-                    .font(.system(size: 34, weight: .black, design: .rounded))
+                    .font(.system(size: 50, weight: .black, design: .rounded))
                     .foregroundStyle( Color(
                         red: 255.0 / 255.0,
                         green: 138.0 / 255.0,
@@ -34,7 +34,7 @@ struct BroccoliView: View {
                 Button {
                 } label: {
                     Text("Freeze It!")
-                        .font(.custom("Helvetica", size: 22))
+                        .font(.system(size: 30, weight: .heavy, design: .rounded))
                         .foregroundStyle(.black)
                         .frame(maxWidth: 250)
                         .frame(height: 150)
@@ -52,7 +52,7 @@ struct BroccoliView: View {
                 Button {
                 } label: {
                     Text("Pickle It!")
-                        .font(.custom("Helvetica", size: 22))
+                        .font(.system(size: 30, weight: .heavy, design: .rounded))
                         .foregroundStyle(.black)
                         .frame(maxWidth: 250)
                         .frame(height: 150)
@@ -72,7 +72,7 @@ struct BroccoliView: View {
                 Button {
                 } label: {
                     Text("Jar It!")
-                        .font(.custom("Helvetica", size: 22))
+                        .font(.system(size: 30, weight: .heavy, design: .rounded))
                         .foregroundStyle(.black)
                         .frame(maxWidth: 250)
                         .frame(height: 150)
