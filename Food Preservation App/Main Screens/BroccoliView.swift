@@ -20,7 +20,7 @@ struct BroccoliView: View {
             
             VStack(spacing: 20) {
                 
-                Text("Broccoli")
+                Text("Tomatoes")
                     .font(.system(size: 50, weight: .black, design: .rounded))
                     .foregroundStyle( Color(
                         red: 255.0 / 255.0,

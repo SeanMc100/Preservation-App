@@ -20,9 +20,9 @@ struct Learn2Preserve: View {
         Foods(itemName: "Carrot"),
         Foods(itemName: "Strawberry"),
         Foods(itemName: "Blueberries"),
+        Foods(itemName: "Raspberries"),
         Foods(itemName: "Tomatoes"),
         Foods(itemName: "Cucumber"),
-        Foods(itemName: "Broccoli"),
         Foods(itemName: "Apple"),
         Foods(itemName: "Pear")
     ]
@@ -74,7 +74,7 @@ struct Learn2Preserve: View {
                         if !searchItem.isEmpty {
                             ForEach(filteredFoods) { food in
                                 NavigationLink {
-                                    if food.itemName == "Broccoli" {
+                                    if food.itemName == "Tomatoes" {
                                         BroccoliView ()
                                     } else {
                                         Text(food.itemName)
