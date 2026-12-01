@@ -46,12 +46,15 @@ struct ContentView: View {
                         List(
                             content: {
                                 ForEach(userLog.foods, id: \.self) { food in
+                                    
+//                                    private var logdate = food.logDATE
+
                                         ZStack {
                                                 HStack {
                                                     
-                                                    RoundedRectangle(cornerRadius: 14)
-                                                        .fill(.gray)
-                                                        .frame(width: 65, height: 65)
+//                                                    RoundedRectangle(cornerRadius: 14)
+//                                                        .fill(.gray)
+//                                                        .frame(width: 65, height: 65)
                                                     
                                                     VStack(alignment: .leading){
                                                         
@@ -61,13 +64,12 @@ struct ContentView: View {
                                                             .padding(.top, 6)
                                                         
                                                         HStack {
-                                                            Text("Log date")
-                                                            Text("•")
-                                                            Text("Shelf Life")
+                                                            
+                                                            Text("Log Date: \(food.logDATE, format: .dateTime.month().day().year())")
+                                                            
                                                         }
                                                         
-                                                        
-                                                        Text("\(food.logDATE)")
+                                                    
                                                         
                                                         Spacer()
                                                     }
@@ -102,6 +104,6 @@ struct ContentView: View {
 }
 
 #Preview {
-    ContentView()
+    NavTabView()
         .environment(UserLog())
 }
