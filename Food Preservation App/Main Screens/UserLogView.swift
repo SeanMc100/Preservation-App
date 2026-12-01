@@ -55,7 +55,7 @@ struct UserLogView: View {
                             path.addLine(to: CGPoint(x: size.width - 16, y: 0))
                             context.stroke(path, with: .color(.black), lineWidth: 6)
                         }
-                        .frame(height: 6)
+                        .frame(height: 1)
                         
                         
                         Toggle("Fresh?" , isOn: $foods.fresh)
@@ -77,7 +77,7 @@ struct UserLogView: View {
                         .datePickerStyle(.graphical)
                         .tint(Color(red: 255/255, green: 138/255, blue: 31/255))
                         DatePicker (
-                            "Log Date",
+                            "Log Time",
                             selection: $logDATE ,
                             displayedComponents: [.hourAndMinute]
                         )
@@ -94,7 +94,7 @@ struct UserLogView: View {
                             path.addLine(to: CGPoint(x: size.width - 16, y: 0))
                             context.stroke(path, with: .color(.black), lineWidth: 6)
                         }
-                        .frame(height: 6)
+                        .frame(height: 1)
                         
                     }
                     
