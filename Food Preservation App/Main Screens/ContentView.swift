@@ -102,5 +102,5 @@ struct ContentView: View {
 
 #Preview {
     ContentView()
-        .environment(UserLog.preview)
+        .environment(UserLog())
 }
