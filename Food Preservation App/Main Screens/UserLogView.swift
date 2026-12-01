@@ -95,7 +95,16 @@ struct UserLogView: View {
                             context.stroke(path, with: .color(.black), lineWidth: 6)
                         }
                         .frame(height: 1)
-                        
+                        Button {
+                            
+                        } label: {
+                            Text("Add Item")
+                                .frame(height: 40)
+                        }
+                        .buttonStyle(.borderedProminent)
+                        .tint(Color(red: 255/255, green: 138/255, blue: 31/255))
+                        .buttonSizing(.flexible)
+                        .frame(maxWidth:350)
                     }
                     
                 }

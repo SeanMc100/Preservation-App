@@ -156,9 +156,6 @@ struct Learn2Preserve: View {
                 .padding(.horizontal, 20)
                 .padding(.top, 10)
             }
-//                          .safeAreaInset(edge: .bottom){
-//                              NavTabView()
-//                          }
         }
         
     }

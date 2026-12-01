@@ -28,7 +28,7 @@ struct NavTabView: View {
                   }
 
                   NavigationStack {
-                      Text("Find Food")
+                      Text("Check the Fridge")
                   }
                   .tabItem {
                       Image(systemName: "checkmark.circle")
