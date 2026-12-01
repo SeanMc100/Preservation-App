@@ -35,12 +35,10 @@ struct Learn2Preserve: View {
     var body: some View {
         NavigationStack {
               ZStack {
-                
                   Color(
                       red: 246.0 / 255.0,
                       green: 251.0 / 255.0,
-                      blue: 244.0 / 255.0
-                  )
+                      blue: 244.0 / 255.0)
                   .ignoresSafeArea()
 
                   VStack(spacing: 20) {
@@ -50,10 +48,8 @@ struct Learn2Preserve: View {
                              .foregroundStyle( Color(
                                 red: 255.0 / 255.0,
                                 green: 138.0 / 255.0,
-                                blue: 31.0 / 255.0
-                            ))
-                             
-//                             .offset(x: -2, y: 0)
+                                blue: 31.0 / 255.0 ))
+                            
              
                       VStack(spacing: 0) {
                           HStack {
@@ -70,8 +66,8 @@ struct Learn2Preserve: View {
                           )
                           .clipShape(RoundedRectangle(cornerRadius: 15))
                           .overlay {
-                              RoundedRectangle(cornerRadius: 15)
-                                  .stroke(.gray.opacity(0.3), lineWidth: 1)
+                              RoundedRectangle(cornerRadius: 30)
+                                  .stroke(.black.opacity(0.3), lineWidth: 1)
                           }
 
                         
@@ -124,7 +120,6 @@ struct Learn2Preserve: View {
                       } label: {
                           Text("Pickling")
                               .font(.system(size: 50, weight: .heavy, design: .rounded))
-//                              .font(.custom("Helvetica", size: 45))
                               .foregroundStyle(.black)
                               .frame(maxWidth: 450)
                               .frame(height: 150)
