@@ -82,7 +82,7 @@ struct UserLogView: View {
                         .datePickerStyle(.graphical)
                         .tint(Color(red: 255/255, green: 138/255, blue: 31/255))
                         DatePicker (
-                            "Log Time",
+                            "Reminder Time",
                             selection: $logDATE ,
                             displayedComponents: [.hourAndMinute]
                         )
