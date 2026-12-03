@@ -18,7 +18,7 @@ struct Learn2Preserve: View {
     
     let foodCatalog = [
         Foods(itemName: "Carrot"),
-        Foods(itemName: "Strawberry"),
+        Foods(itemName: "Strawberries"),
         Foods(itemName: "Blueberries"),
         Foods(itemName: "Raspberries"),
         Foods(itemName: "Tomatoes"),
@@ -74,12 +74,7 @@ struct Learn2Preserve: View {
                         if !searchItem.isEmpty {
                             ForEach(filteredFoods) { food in
                                 NavigationLink {
-                                    if food.itemName == "Tomatoes" {
-                                        BroccoliView ()
-                                    } else {
-                                        Text(food.itemName)
-                                    }
-                                    
+                                    BroccoliView(foodName: food.itemName)
                                 } label: {
                                     Text(food.itemName)
                                         .foregroundStyle(.black)
@@ -114,6 +109,7 @@ struct Learn2Preserve: View {
                             )
                             .clipShape(RoundedRectangle(cornerRadius: 30))
                     }
+                    .accessibilityLabel("Freezing")
                     
                     
                     NavigationLink{

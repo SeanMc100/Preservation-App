@@ -24,9 +24,8 @@ struct NavTabView: View {
                       Text("Learn")
                   }
 
-                  NavigationStack {
-                      Text("Check the Fridge")
-                  }
+                  FullLog()
+                  
                   .tabItem {
                       Image(systemName: "archivebox")
                       Text("User Log")
