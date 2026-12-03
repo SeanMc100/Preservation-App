@@ -161,9 +161,9 @@ struct JarringView: View {
                     .padding(.horizontal, 20)
                     .padding(.top, 10)
                 }
-                Spacer()
+                
             }
-            
+
         }
     }
 }
