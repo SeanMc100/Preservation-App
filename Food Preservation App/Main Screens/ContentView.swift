@@ -36,11 +36,10 @@ struct ContentView: View {
                     
                     HStack {
                         Text("Recently Logged")
-                            .padding(.leading, 25)
+                            .padding(.trailing, 170)
                             .padding(.top, 10)
                             .font(.title2)
                             .bold()
-                        Spacer()
                     }
                     
                     if userLog.foods.isEmpty {

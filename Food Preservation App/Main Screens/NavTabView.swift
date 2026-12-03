@@ -20,15 +20,15 @@ struct NavTabView: View {
                   Learn2Preserve()
             
                   .tabItem {
-                      Image(systemName: "leaf")
+                      Image(systemName: "graduationcap.fill")
                       Text("Learn")
                   }
 
                   FullLog()
                   
                   .tabItem {
-                      Image(systemName: "archivebox")
-                      Text("User Log")
+                      Image(systemName: "pencil.and.list.clipboard")
+                      Text("Food Log")
                   }
               }
               .tint(

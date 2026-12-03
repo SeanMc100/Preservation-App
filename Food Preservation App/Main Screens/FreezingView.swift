@@ -35,15 +35,15 @@ struct FreezingView: View {
                         .offset(x: -2, y: 0)
                         .padding()
                     
-                    HStack {
+//                    HStack {
                         NavigationLink {
                             BroccoliFreezeView (method: method, foodName: "Tomatoes")
                         } label: {
                             Text("Tomatoes")
                                 .font(.system(size: 20, weight: .heavy, design: .rounded))
                                 .foregroundStyle(.black)
-                                .frame(maxWidth: 250)
-                                .frame(height: 150)
+                                .frame(maxWidth: 350)
+                                .frame(height: 80)
                                 .background(
                                     Color(
                                         red: 255.0 / 255.0,
@@ -61,8 +61,8 @@ struct FreezingView: View {
                             Text("Carrots")
                                 .font(.system(size: 20, weight: .heavy, design: .rounded))
                                 .foregroundStyle(.black)
-                                .frame(maxWidth: 250)
-                                .frame(height: 150)
+                                .frame(maxWidth: 350)
+                                .frame(height: 80)
                                 .background(
                                     Color(
                                         red: 255.0 / 255.0,
@@ -72,18 +72,18 @@ struct FreezingView: View {
                                 )
                                 .clipShape(RoundedRectangle(cornerRadius: 30))
                         }
-                    }
-                    .padding(.horizontal, 20)
-                    .padding(.top, 10)
-                    HStack {
+//                    }
+//                    .padding(.horizontal, 20)
+//                    .padding(.top, 10)
+//                    HStack {
                         NavigationLink {
                             BroccoliFreezeView (method: method, foodName: "Strawberries")
                         } label: {
                             Text("Strawberry")
                                 .font(.system(size: 20, weight: .heavy, design: .rounded))
                                 .foregroundStyle(.black)
-                                .frame(maxWidth: 250)
-                                .frame(height: 150)
+                                .frame(maxWidth: 350)
+                                .frame(height: 80)
                                 .background(
                                     Color(
                                         red: 255.0 / 255.0,
@@ -99,8 +99,8 @@ struct FreezingView: View {
                             Text("Blueberries")
                                 .font(.system(size: 20, weight: .heavy, design: .rounded))
                                 .foregroundStyle(.black)
-                                .frame(maxWidth: 250)
-                                .frame(height: 150)
+                                .frame(maxWidth: 350)
+                                .frame(height: 80)
                                 .background(
                                     Color(
                                         red: 255.0 / 255.0,
@@ -110,18 +110,18 @@ struct FreezingView: View {
                                 )
                                 .clipShape(RoundedRectangle(cornerRadius: 30))
                         }
-                    }
-                    .padding(.horizontal, 20)
-                    .padding(.top, 10)
-                    HStack {
+//                    }
+//                    .padding(.horizontal, 20)
+//                    .padding(.top, 10)
+//                    HStack {
                         NavigationLink {
                             BroccoliFreezeView (method: method, foodName: "Apples")
                         } label: {
                             Text("Apples")
                                 .font(.system(size: 20, weight: .heavy, design: .rounded))
                                 .foregroundStyle(.black)
-                                .frame(maxWidth: 250)
-                                .frame(height: 150)
+                                .frame(maxWidth: 350)
+                                .frame(height: 80)
                                 .background(
                                     Color(
                                         red: 255.0 / 255.0,
@@ -137,8 +137,8 @@ struct FreezingView: View {
                             Text("Pears")
                                 .font(.system(size: 20, weight: .heavy, design: .rounded))
                                 .foregroundStyle(.black)
-                                .frame(maxWidth: 250)
-                                .frame(height: 150)
+                                .frame(maxWidth: 350)
+                                .frame(height: 80)
                                 .background(
                                     Color(
                                         red: 255.0 / 255.0,
@@ -148,10 +148,10 @@ struct FreezingView: View {
                                 )
                                 .clipShape(RoundedRectangle(cornerRadius: 30))
                         }
-                    }
-                    
-                    .padding(.horizontal, 20)
-                    .padding(.top, 10)
+//                    }
+//                    
+//                    .padding(.horizontal, 20)
+//                    .padding(.top, 10)
                 }
                 Spacer()
             }

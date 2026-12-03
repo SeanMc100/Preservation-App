@@ -22,10 +22,12 @@ struct Learn2Preserve: View {
         Foods(itemName: "Blueberries"),
         Foods(itemName: "Raspberries"),
         Foods(itemName: "Tomatoes"),
-        Foods(itemName: "Cucumber"),
+        Foods(itemName: "Cucumbers"),
         Foods(itemName: "Apple"),
         Foods(itemName: "Pear")
     ]
+    
+    let bgColor: Color = Color(red: 255.0 / 255.0, green: 138.0 / 255.0, blue: 31.0 / 255.0)
     
     var filteredFoods: [Foods] {
         foodCatalog.filter {
@@ -92,22 +94,34 @@ struct Learn2Preserve: View {
                         }
                     }
                     
+                    
                     NavigationLink{
                         FreezingView()
                     }label: {
-                        Text("Freezing")
-                            .font(.system(size: 50, weight: .heavy, design: .rounded))
-                            .foregroundStyle(.black)
-                            .frame(maxWidth: 450)
-                            .frame(height: 150)
-                            .background(
-                                Color(
-                                    red: 255.0 / 255.0,
-                                    green: 138.0 / 255.0,
-                                    blue: 31.0 / 255.0
+                        HStack {
+                            Image(systemName: "snowflake")
+                                .font(.largeTitle)
+                                .foregroundStyle(bgColor)
+                            
+                                .frame(width: 80)
+                                .frame(height: 80)
+                                .background(Color.white)
+                                .clipShape(RoundedRectangle(cornerRadius: 20))
+                                .padding(.leading, -27)
+                                .padding(.trailing, 10)
+                        
+                            Text("Freezing")
+                                .font(.system(size: 50, weight: .heavy, design: .rounded))
+                                .foregroundStyle(.white)
+                        }
+                                .frame(maxWidth: 450)
+                                .frame(height: 110)
+                                .background(
+                                    Color(
+                                        bgColor
+                                    )
                                 )
-                            )
-                            .clipShape(RoundedRectangle(cornerRadius: 30))
+                                .clipShape(RoundedRectangle(cornerRadius: 30))
                     }
                     .accessibilityLabel("Freezing")
                     
@@ -115,16 +129,28 @@ struct Learn2Preserve: View {
                     NavigationLink{
                         PicklingView()
                     } label: {
-                        Text("Pickling")
-                            .font(.system(size: 50, weight: .heavy, design: .rounded))
-                            .foregroundStyle(.black)
+                        HStack {
+                            Image(systemName: "waterbottle.fill")
+                                .font(.largeTitle)
+                                .foregroundStyle(bgColor)
+                            
+                                .frame(width: 80)
+                                .frame(height: 80)
+                                .background(Color.white)
+                                .clipShape(RoundedRectangle(cornerRadius: 20))
+                                .padding(.leading, -40)
+                                .padding(.trailing, 10)
+                            
+                            Text("Pickling")
+                                .font(.system(size: 50, weight: .heavy, design: .rounded))
+                                .foregroundStyle(.white)
+
+                        }
                             .frame(maxWidth: 450)
-                            .frame(height: 150)
+                            .frame(height: 110)
                             .background(
                                 Color(
-                                    red: 255.0 / 255.0,
-                                    green: 138.0 / 255.0,
-                                    blue: 31.0 / 255.0
+                                    bgColor
                                 )
                             )
                             .clipShape(RoundedRectangle(cornerRadius: 30))
@@ -134,16 +160,27 @@ struct Learn2Preserve: View {
                         JarringView ()
                     } label: {
                         
-                        Text("Jarring")
-                            .font(.system(size: 50, weight: .heavy, design: .rounded))
-                            .foregroundStyle(.black)
+                        HStack {
+                            Image(systemName: "archivebox.fill")
+                                .font(.largeTitle)
+                                .foregroundStyle(bgColor)
+                            
+                                .frame(width: 80)
+                                .frame(height: 80)
+                                .background(Color.white)
+                                .clipShape(RoundedRectangle(cornerRadius: 20))
+                                .padding(.leading, -58)
+                                .padding(.trailing, 10)
+                            
+                            Text("Jarring")
+                                .font(.system(size: 50, weight: .heavy, design: .rounded))
+                                .foregroundStyle(.white)
+                        }
                             .frame(maxWidth: 450)
-                            .frame(height: 150)
+                            .frame(height: 110)
                             .background(
                                 Color(
-                                    red: 255.0 / 255.0,
-                                    green: 138.0 / 255.0,
-                                    blue: 31.0 / 255.0
+                                    bgColor
                                 )
                             )
                             .clipShape(RoundedRectangle(cornerRadius: 30))
@@ -154,8 +191,10 @@ struct Learn2Preserve: View {
                 }
                 .padding(.horizontal, 20)
                 .padding(.top, 10)
+
             }
         }
+
         
     }
 }
