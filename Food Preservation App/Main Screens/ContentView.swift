@@ -39,52 +39,59 @@ struct ContentView: View {
                     
                     HStack {
                         Text("Recently Logged")
-                            .padding(.leading, 25)
+                            .padding(.trailing, 170)
                             .padding(.top, 10)
                             .font(.title2)
                             .bold()
-                        Spacer()
                     }
                     
+                    if userLog.foods.isEmpty {
+                        Text("There are currently no items in your log")
+                            .padding(.top, 100)
+                        Spacer()
+                    }
+                    else {
                         List(
                             content: {
                                 ForEach(userLog.foods, id: \.self) { food in
                                     
-//                                    private var logdate = food.logDATE
-
-                                        ZStack {
+                                    //                                    private var logdate = food.logDATE
+                                    
+                                    ZStack {
+                                        HStack {
+                                            
+                                            //                                                    RoundedRectangle(cornerRadius: 14)
+                                            //                                                        .fill(.gray)
+                                            //                                                        .frame(width: 65, height: 65)
+                                            
+                                            VStack(alignment: .leading){
+                                                
+                                                Text(food.itemName)
+                                                    .bold()
+                                                    .font(.title3)
+                                                    .padding(.top, 6)
+                                                
                                                 HStack {
                                                     
-//                                                    RoundedRectangle(cornerRadius: 14)
-//                                                        .fill(.gray)
-//                                                        .frame(width: 65, height: 65)
+                                                    Text("Log Date: \(food.logDATE, format: .dateTime.month().day().year())")
                                                     
-                                                    VStack(alignment: .leading){
-                                                        
-                                                        Text(food.itemName)
-                                                            .bold()
-                                                            .font(.title3)
-                                                            .padding(.top, 6)
-                                                        
-                                                        HStack {
-                                                            
-                                                            Text("Log Date: \(food.logDATE, format: .dateTime.month().day().year())")
-                                                            
-                                                        }
-                                                        
-                                                    
-                                                        
-                                                        Spacer()
-                                                    }
-                                                    .frame(height: 50)
-                                                    
-                                                    Spacer()
                                                 }
-                                                .frame(maxWidth: .infinity)
+                                                
+                                                
+                                                
+                                                Spacer()
+                                            }
+                                            .frame(height: 50)
+                                            
+                                            Spacer()
+                                        }
+                                        .frame(maxWidth: .infinity)
                                     }
                                 }
-                        }
-                    )
+                            }
+                        )
+                        .scrollContentBackground(.hidden)
+                    }
             }
                 //            .safeAreaInset(edge: .bottom) {
                 

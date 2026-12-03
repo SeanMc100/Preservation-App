@@ -9,7 +9,7 @@ import SwiftUI
 
 struct BroccoliView: View {
     
-    var foodName = "Pickles"
+    var foodName: String
     
     var body: some View {
         NavigationStack {
@@ -24,7 +24,7 @@ struct BroccoliView: View {
                 
                 VStack(spacing: 20) {
                     
-                    Text("Tomatoes")
+                    Text(foodName)
                         .font(.system(size: 50, weight: .black, design: .rounded))
                         .foregroundStyle( Color(
                             red: 255.0 / 255.0,
@@ -35,64 +35,72 @@ struct BroccoliView: View {
                         .offset(x: -2, y: 0)
                         .padding()
                     
-                    NavigationLink {
-                        BroccoliFreezeView (method: "Freezing", foodName: foodName)
-                    } label: {
-                        Text("Freeze It!")
-                            .font(.system(size: 30, weight: .heavy, design: .rounded))
-                            .foregroundStyle(.black)
-                            .frame(maxWidth: 250)
-                            .frame(height: 150)
-                            .background(
-                                Color(
-                                    red: 255.0 / 255.0,
-                                    green: 138.0 / 255.0,
-                                    blue: 31.0 / 255.0
+                    if preservationGuides["\(foodName)-Freezing"] != nil {
+                        NavigationLink {
+                            BroccoliFreezeView (method: "Freezing", foodName: foodName)
+                        } label: {
+                            Text("Freeze It!")
+                                .font(.system(size: 30, weight: .heavy, design: .rounded))
+                                .foregroundStyle(.black)
+                                .frame(maxWidth: 250)
+                                .frame(height: 150)
+                                .background(
+                                    Color(
+                                        red: 255.0 / 255.0,
+                                        green: 138.0 / 255.0,
+                                        blue: 31.0 / 255.0
+                                    )
                                 )
-                            )
-                            .clipShape(RoundedRectangle(cornerRadius: 30))
+                                .clipShape(RoundedRectangle(cornerRadius: 30))
+                        }
                     }
                     
-                    
-                    Button {
-                    } label: {
-                        Text("Pickle It!")
-                            .font(.system(size: 30, weight: .heavy, design: .rounded))
-                            .foregroundStyle(.black)
-                            .frame(maxWidth: 250)
-                            .frame(height: 150)
-                            .background(
-                                Color(
-                                    red: 255.0 / 255.0,
-                                    green: 138.0 / 255.0,
-                                    blue: 31.0 / 255.0
+                    if preservationGuides["\(foodName)-Pickling"] != nil {
+                        NavigationLink {
+                            BroccoliFreezeView (method: "Pickling", foodName: foodName)
+                        } label: {
+                            Text("Pickle It!")
+                                .font(.system(size: 30, weight: .heavy, design: .rounded))
+                                .foregroundStyle(.black)
+                                .frame(maxWidth: 250)
+                                .frame(height: 150)
+                                .background(
+                                    Color(
+                                        red: 255.0 / 255.0,
+                                        green: 138.0 / 255.0,
+                                        blue: 31.0 / 255.0
+                                    )
                                 )
-                            )
-                            .clipShape(RoundedRectangle(cornerRadius: 30))
+                                .clipShape(RoundedRectangle(cornerRadius: 30))
+                        }
+                        
+                        .padding(.horizontal, 20)
+                        .padding(.top, 10)
+                        
                     }
                     
-                    .padding(.horizontal, 20)
-                    .padding(.top, 10)
-                    
-                    Button {
-                    } label: {
-                        Text("Jar It!")
-                            .font(.system(size: 30, weight: .heavy, design: .rounded))
-                            .foregroundStyle(.black)
-                            .frame(maxWidth: 250)
-                            .frame(height: 150)
-                            .background(
-                                Color(
-                                    red: 255.0 / 255.0,
-                                    green: 138.0 / 255.0,
-                                    blue: 31.0 / 255.0
+                    if preservationGuides["\(foodName)-Sugaring"] != nil {
+                        NavigationLink {
+                            BroccoliFreezeView (method: "Sugaring", foodName: foodName)
+                        } label: {
+                            Text("Jar It!")
+                                .font(.system(size: 30, weight: .heavy, design: .rounded))
+                                .foregroundStyle(.black)
+                                .frame(maxWidth: 250)
+                                .frame(height: 150)
+                                .background(
+                                    Color(
+                                        red: 255.0 / 255.0,
+                                        green: 138.0 / 255.0,
+                                        blue: 31.0 / 255.0
+                                    )
                                 )
-                            )
-                            .clipShape(RoundedRectangle(cornerRadius: 30))
+                                .clipShape(RoundedRectangle(cornerRadius: 30))
+                        }
+                        
+                        .padding(.horizontal, 20)
+                        .padding(.top, 10)
                     }
-                    
-                    .padding(.horizontal, 20)
-                    .padding(.top, 10)
                 }
             }
             
@@ -100,5 +108,5 @@ struct BroccoliView: View {
     }
 }
 #Preview {
-    BroccoliView()
+    BroccoliView(foodName: "Strawberries")
 }

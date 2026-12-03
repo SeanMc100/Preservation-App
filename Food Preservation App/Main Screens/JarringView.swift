@@ -55,7 +55,8 @@ struct JarringView: View {
                             }
                             
                             
-                            Button {
+                            NavigationLink {
+                                BroccoliFreezeView (method: method, foodName: "Carrots")
                             } label: {
                                 Text("Carrots")
                                     .font(.system(size: 20, weight: .heavy, design: .rounded))
@@ -75,7 +76,8 @@ struct JarringView: View {
                         .padding(.horizontal, 20)
                         .padding(.top, 10)
                         HStack {
-                            Button {
+                            NavigationLink {
+                                BroccoliFreezeView (method: method, foodName: "Strawberries")
                             } label: {
                                 Text("Strawberry")
                                     .font(.system(size: 20, weight: .heavy, design: .rounded))
@@ -91,7 +93,8 @@ struct JarringView: View {
                                     )
                                     .clipShape(RoundedRectangle(cornerRadius: 30))
                             }
-                            Button {
+                            NavigationLink {
+                                BroccoliFreezeView (method: method, foodName: "Blueberries")
                             } label: {
                                 Text("Blueberries")
                                     .font(.system(size: 20, weight: .heavy, design: .rounded))
@@ -111,7 +114,8 @@ struct JarringView: View {
                         .padding(.horizontal, 20)
                         .padding(.top, 10)
                         HStack {
-                            Button {
+                            NavigationLink {
+                                BroccoliFreezeView (method: method, foodName: "Apples")
                             } label: {
                                 Text("Apples")
                                     .font(.system(size: 20, weight: .heavy, design: .rounded))
@@ -127,7 +131,8 @@ struct JarringView: View {
                                     )
                                     .clipShape(RoundedRectangle(cornerRadius: 30))
                             }
-                            Button {
+                            NavigationLink {
+                                BroccoliFreezeView (method: method, foodName: "Pears")
                             } label: {
                                 Text("Pears")
                                     .font(.system(size: 20, weight: .heavy, design: .rounded))
@@ -147,24 +152,25 @@ struct JarringView: View {
                         .padding(.horizontal, 20)
                         .padding(.top, 10)
                         
-                        Button {
-                        } label: {
-                            Text("Cucumbers")
-                                .font(.system(size: 20, weight: .heavy, design: .rounded))
-                                .foregroundStyle(.black)
-                                .frame(maxWidth: 350)
-                                .frame(height: 150)
-                                .background(
-                                    Color(
-                                        red: 255.0 / 255.0,
-                                        green: 138.0 / 255.0,
-                                        blue: 31.0 / 255.0
-                                    )
-                                )
-                                .clipShape(RoundedRectangle(cornerRadius: 30))
-                        }
-                        .padding(.horizontal, 20)
-                        .padding(.top, 10)
+//                        NavigationLink {
+//                            BroccoliFreezeView (method: method, foodName: "Cucumber")
+//                        } label: {
+//                            Text("Cucumbers")
+//                                .font(.system(size: 20, weight: .heavy, design: .rounded))
+//                                .foregroundStyle(.black)
+//                                .frame(maxWidth: 350)
+//                                .frame(height: 150)
+//                                .background(
+//                                    Color(
+//                                        red: 255.0 / 255.0,
+//                                        green: 138.0 / 255.0,
+//                                        blue: 31.0 / 255.0
+//                                    )
+//                                )
+//                                .clipShape(RoundedRectangle(cornerRadius: 30))
+//                        }
+//                        .padding(.horizontal, 20)
+//                        .padding(.top, 10)
                     }
                     Spacer()
                 }

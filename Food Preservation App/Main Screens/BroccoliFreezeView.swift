@@ -163,14 +163,7 @@ struct BroccoliFreezeView: View {
     }
 }
 
-#Preview {
-    NavigationStack {
-        BroccoliFreezeView(
-            method: "Freezing",
-            foodName: "Tomatoes"
-        )
-    }
-}
+
 
 #Preview {
     NavigationStack {
