@@ -55,7 +55,8 @@ struct FreezingView: View {
                         }
                         
                         
-                        Button {
+                        NavigationLink {
+                            BroccoliFreezeView (method: method, foodName: "Carrots")
                         } label: {
                             Text("Carrots")
                                 .font(.system(size: 20, weight: .heavy, design: .rounded))

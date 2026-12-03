@@ -86,5 +86,5 @@ struct BroccoliFreezeView: View {
 }
 
 #Preview {
-    BroccoliFreezeView(method: "Sugaring", foodName: "Tomatoes")
+    BroccoliFreezeView(method: "Freezing", foodName: "Tomatoes")
 }
