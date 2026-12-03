@@ -8,6 +8,9 @@
 import SwiftUI
 
 struct PicklingView: View {
+    
+    @State private var method = "Pickling"
+    
     var body: some View {
         ZStack {
           

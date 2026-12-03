@@ -8,6 +8,9 @@
 import SwiftUI
 
 struct BroccoliView: View {
+    
+    var foodName = "Pickles"
+    
     var body: some View {
         NavigationStack {
             ZStack {
@@ -33,7 +36,7 @@ struct BroccoliView: View {
                         .padding()
                     
                     NavigationLink {
-                        BroccoliFreezeView ()
+                        BroccoliFreezeView (method: "Freezing", foodName: foodName)
                     } label: {
                         Text("Freeze It!")
                             .font(.system(size: 30, weight: .heavy, design: .rounded))
