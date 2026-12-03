@@ -11,3 +11,8 @@ import SwiftUI
         }
     }
 }
+
+//#Preview {
+//    NavTabView()
+//        .environment(userLog())
+//}

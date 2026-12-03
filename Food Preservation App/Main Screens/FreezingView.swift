@@ -8,6 +8,9 @@
 import SwiftUI
 
 struct FreezingView: View {
+    
+    @State private var method = "Freezing"
+    
     var body: some View {
         NavigationStack {
             ZStack {
@@ -34,7 +37,7 @@ struct FreezingView: View {
                     
                     HStack {
                         NavigationLink {
-                            BroccoliFreezeView ()
+                            BroccoliFreezeView (method: method, foodName: "Tomatoes")
                         } label: {
                             Text("Tomatoes")
                                 .font(.system(size: 20, weight: .heavy, design: .rounded))
