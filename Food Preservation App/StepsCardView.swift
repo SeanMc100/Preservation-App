@@ -13,10 +13,10 @@ struct StepsCardView: View {
     
     var body: some View {
         
-        VStack(alignment: .leading, spacing: 6) {
+        VStack(alignment: .leading, spacing: 2) {
             
             Text("How To Do It")
-                .font(.system(size: 12, weight: .bold))
+                .font(.system(size: 20, weight: .bold))
                 .foregroundStyle(.green)
             
             ForEach(preservationGuides["\(foodName)-\(method)"]?.steps ?? [], id:\.self) { food in
