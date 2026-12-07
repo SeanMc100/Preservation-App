@@ -12,6 +12,7 @@ struct Food: Hashable {
     let imageName: String
     let preservationMethod: PreservationMethod
     let shelfLife: Int
+    
 
 }
 

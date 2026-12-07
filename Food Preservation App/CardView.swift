@@ -13,10 +13,13 @@ struct CardView: View {
     var headingText:String
     var body: some View {
         VStack(alignment: .leading, spacing: 6)  {
-            Text("\(headingText)")
-                .font(.system(size: 15, weight: .bold))
+//            Text("\(headingText)")
+//                .font(.system(size: 20, weight: .bold))
+//                .foregroundStyle(.green)
+            Text("What You Need")
+                .font(.system(size: 20, weight: .bold))
                 .foregroundStyle(.green)
-                
+            
             ForEach(preservationGuides["\(foodName)-\(method)"]?.requirements ?? [], id:\.self) { food in
                 
                 HStack(/*alignment: .leading*/ spacing: 8) {
@@ -24,7 +27,9 @@ struct CardView: View {
                     .bold()
                     Text("")
                     Text(food)
+            
                 }
+                
             }
         }
         .frame(maxWidth: .infinity, alignment: .leading)

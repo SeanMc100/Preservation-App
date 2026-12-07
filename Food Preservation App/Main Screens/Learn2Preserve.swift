@@ -16,6 +16,12 @@ struct Learn2Preserve: View {
     @State private var showSuggestions = false
     
     
+    @State var preservationDefintion: [PreservationDefinitions] = [
+        PreservationDefinitions(method: .frozen, imageName: "frozenFOOD",symbolName: "snowflake", definition: "A preservation method using temperatures between 0°F or below. "),
+        PreservationDefinitions(method: .jarred, imageName: "jarringFOOD", symbolName: "waterbottle.fill", definition: "Packing food into glass jars and heating them to kill bacteria and create an airtight vacuum seal."),
+        PreservationDefinitions(method: .pickled, imageName: "picklingFOOD",symbolName: "archivebox.fill", definition: "A method that extends shelf life by soaking foods in an acidic vinegar solution or a salty brine.")
+    ]
+    
     let foodCatalog = [
         Foods(itemName: "Carrot"),
         Foods(itemName: "Strawberries"),
@@ -94,7 +100,38 @@ struct Learn2Preserve: View {
                         }
                     }
                     
-                    
+                
+//                    ForEach(preservationDefintion, id: \.self) { method in
+//                        NavigationLink{
+//                            BroccoliFreezeView(method: method.method.rawValue , foodName: "",perservationDefinition: method)
+//                        }label: {
+//                            HStack {
+//                                Image(systemName: method.symbolName)
+//                                    .font(.largeTitle)
+//                                    .foregroundStyle(bgColor)
+//                                
+//                                    .frame(width: 80)
+//                                    .frame(height: 80)
+//                                    .background(Color.white)
+//                                    .clipShape(RoundedRectangle(cornerRadius: 20))
+//                                    .padding(.leading, -27)
+//                                    .padding(.trailing, 10)
+//                            
+//                                Text(method.method.rawValue)
+//                                    .font(.system(size: 50, weight: .heavy, design: .rounded))
+//                                    .foregroundStyle(.white)
+//                            }
+//                                    .frame(maxWidth: 450)
+//                                    .frame(height: 110)
+//                                    .background(
+//                                        Color(
+//                                            bgColor
+//                                        )
+//                                    )
+//                                    .clipShape(RoundedRectangle(cornerRadius: 30))
+//                        }
+//                        
+//                    }
                     NavigationLink{
                         FreezingView()
                     }label: {

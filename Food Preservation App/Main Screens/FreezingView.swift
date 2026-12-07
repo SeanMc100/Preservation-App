@@ -11,6 +11,7 @@ struct FreezingView: View {
     
     @State private var method = "Freezing"
     
+    
     var body: some View {
         NavigationStack {
             ZStack {
@@ -35,13 +36,13 @@ struct FreezingView: View {
                         .offset(x: -2, y: 0)
                         .padding()
                     
-//                    HStack {
+
                         NavigationLink {
                             BroccoliFreezeView (method: method, foodName: "Tomatoes")
                         } label: {
                             Text("Tomatoes")
                                 .font(.system(size: 20, weight: .heavy, design: .rounded))
-                                .foregroundStyle(.black)
+                                .foregroundStyle(.white)
                                 .frame(maxWidth: 350)
                                 .frame(height: 80)
                                 .background(

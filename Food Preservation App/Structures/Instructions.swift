@@ -7,6 +7,11 @@
 
 import Foundation
 
+let definitions: [String: String] = [
+    "Freezing": "this is a description",
+    "Pickling": "pickling description",
+    
+]
 
 
 let preservationGuides: [String: (requirements: [String], steps: [String])] = [

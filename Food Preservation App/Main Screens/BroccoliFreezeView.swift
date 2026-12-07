@@ -11,6 +11,7 @@ struct BroccoliFreezeView: View {
     
     @State var method: String
     @State var foodName: String
+    @State var perservationDefinition: PreservationDefinitions = PreservationDefinitions(method: .frozen, imageName: "", symbolName: "", definition: "")
     
     @Environment(\.dismiss) private var dismiss
     
@@ -43,7 +44,7 @@ struct BroccoliFreezeView: View {
                         
                         ZStack(alignment: .topLeading) {
                             
-                            Image("frozenFOOD")
+                            Image(method)
                                 .resizable()
                                 .scaledToFill()
                                 .frame(
@@ -76,20 +77,22 @@ struct BroccoliFreezeView: View {
                                 ))
                                 .frame(maxWidth: .infinity)
                                 .padding(.top, 2)
-                            
                             Text(foodName)
                                 .font(.system(size: 14, weight: .medium))
                                 .foregroundStyle(.secondary)
                             
                             // DEFINITION
                             
+                            Text(definitions[method])
+
+                            
                             VStack(alignment: .leading, spacing: 6) {
                                 
-                                Text("Definition")
-                                    .font(.system(size: 12, weight: .bold))
-                                    .foregroundStyle(green)
+//                                Text("Definition")
+//                                    .font(.system(size: 15, weight: .bold))
+//                                    .foregroundStyle(.green)
                                 
-                                Text("A preservation method using temperatures between 0°F or below. ")
+                                Text(perservationDefinition.definition)
                                     .font(.system(size: 15))
                                     .foregroundStyle(.primary)
                             }
@@ -102,9 +105,9 @@ struct BroccoliFreezeView: View {
                             
                             VStack(alignment: .leading, spacing: 6) {
                                 
-                                Text("What you need")
-                                    .font(.system(size: 12, weight: .bold))
-                                    .foregroundStyle(green)
+//                                Text("What you need")
+//                                    .font(.system(size: 12, weight: .bold))
+//                                    .foregroundStyle(green)
                                 CardView(foodName: foodName, method: method, headingText: "")
                                     .padding()
                                 

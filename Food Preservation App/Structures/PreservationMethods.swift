@@ -7,11 +7,11 @@
 
 import Foundation
 
-enum PreservationMethod {
+enum PreservationMethod: String  {
     
-    case frozen
-    case pickled
-    case jarred
+    case frozen = "Frozen"
+    case pickled = "Pickled"
+    case jarred = "Jarred"
     
 }
 

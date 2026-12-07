@@ -35,15 +35,15 @@ struct JarringView: View {
                         .offset(x: -2, y: 0)
                         .padding()
                     ScrollView {
-                        HStack {
+                        VStack {
                             NavigationLink {
                                 BroccoliFreezeView (method: method, foodName: "Tomatoes")
                             } label: {
                                 Text("Tomatoes")
                                     .font(.system(size: 20, weight: .heavy, design: .rounded))
                                     .foregroundStyle(.black)
-                                    .frame(maxWidth: 250)
-                                    .frame(height: 150)
+                                    .frame(maxWidth: 350)
+                                    .frame(height: 80)
                                     .background(
                                         Color(
                                             red: 255.0 / 255.0,
@@ -53,6 +53,7 @@ struct JarringView: View {
                                     )
                                     .clipShape(RoundedRectangle(cornerRadius: 30))
                             }
+                            
                             
                             
                             NavigationLink {
@@ -61,8 +62,8 @@ struct JarringView: View {
                                 Text("Carrots")
                                     .font(.system(size: 20, weight: .heavy, design: .rounded))
                                     .foregroundStyle(.black)
-                                    .frame(maxWidth: 250)
-                                    .frame(height: 150)
+                                    .frame(maxWidth: 350)
+                                    .frame(height: 80)
                                     .background(
                                         Color(
                                             red: 255.0 / 255.0,
@@ -72,18 +73,19 @@ struct JarringView: View {
                                     )
                                     .clipShape(RoundedRectangle(cornerRadius: 30))
                             }
+                            
                         }
                         .padding(.horizontal, 20)
                         .padding(.top, 10)
-                        HStack {
+                        
                             NavigationLink {
                                 BroccoliFreezeView (method: method, foodName: "Strawberries")
                             } label: {
                                 Text("Strawberry")
                                     .font(.system(size: 20, weight: .heavy, design: .rounded))
                                     .foregroundStyle(.black)
-                                    .frame(maxWidth: 250)
-                                    .frame(height: 150)
+                                    .frame(maxWidth: 350)
+                                    .frame(height: 80)
                                     .background(
                                         Color(
                                             red: 255.0 / 255.0,
@@ -93,14 +95,14 @@ struct JarringView: View {
                                     )
                                     .clipShape(RoundedRectangle(cornerRadius: 30))
                             }
-                            NavigationLink {
+                                                        NavigationLink {
                                 BroccoliFreezeView (method: method, foodName: "Blueberries")
                             } label: {
                                 Text("Blueberries")
                                     .font(.system(size: 20, weight: .heavy, design: .rounded))
                                     .foregroundStyle(.black)
-                                    .frame(maxWidth: 250)
-                                    .frame(height: 150)
+                                    .frame(maxWidth: 350)
+                                    .frame(height: 80)
                                     .background(
                                         Color(
                                             red: 255.0 / 255.0,
@@ -110,18 +112,19 @@ struct JarringView: View {
                                     )
                                     .clipShape(RoundedRectangle(cornerRadius: 30))
                             }
-                        }
+                            
                         .padding(.horizontal, 20)
                         .padding(.top, 10)
-                        HStack {
+                        
+                        
                             NavigationLink {
                                 BroccoliFreezeView (method: method, foodName: "Apples")
                             } label: {
                                 Text("Apples")
                                     .font(.system(size: 20, weight: .heavy, design: .rounded))
                                     .foregroundStyle(.black)
-                                    .frame(maxWidth: 250)
-                                    .frame(height: 150)
+                                    .frame(maxWidth: 350)
+                                    .frame(height: 80)
                                     .background(
                                         Color(
                                             red: 255.0 / 255.0,
@@ -131,14 +134,15 @@ struct JarringView: View {
                                     )
                                     .clipShape(RoundedRectangle(cornerRadius: 30))
                             }
+                            
                             NavigationLink {
                                 BroccoliFreezeView (method: method, foodName: "Pears")
                             } label: {
                                 Text("Pears")
                                     .font(.system(size: 20, weight: .heavy, design: .rounded))
                                     .foregroundStyle(.black)
-                                    .frame(maxWidth: 250)
-                                    .frame(height: 150)
+                                    .frame(maxWidth: 350)
+                                    .frame(height: 80)
                                     .background(
                                         Color(
                                             red: 255.0 / 255.0,
@@ -148,7 +152,8 @@ struct JarringView: View {
                                     )
                                     .clipShape(RoundedRectangle(cornerRadius: 30))
                             }
-                        }
+                            
+                        
                         .padding(.horizontal, 20)
                         .padding(.top, 10)
                         
