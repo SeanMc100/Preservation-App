@@ -10,6 +10,7 @@ import SwiftUI
 struct JarringView: View {
     
     @State private var method = "Sugaring"
+    private var foregroundColor = Color(.white)
     
     var body: some View {
         NavigationStack {
@@ -41,7 +42,7 @@ struct JarringView: View {
                             } label: {
                                 Text("Tomatoes")
                                     .font(.system(size: 20, weight: .heavy, design: .rounded))
-                                    .foregroundStyle(.black)
+                                    .foregroundStyle(foregroundColor)
                                     .frame(maxWidth: 350)
                                     .frame(height: 80)
                                     .background(
@@ -61,7 +62,7 @@ struct JarringView: View {
                             } label: {
                                 Text("Carrots")
                                     .font(.system(size: 20, weight: .heavy, design: .rounded))
-                                    .foregroundStyle(.black)
+                                    .foregroundStyle(foregroundColor)
                                     .frame(maxWidth: 350)
                                     .frame(height: 80)
                                     .background(
@@ -83,7 +84,7 @@ struct JarringView: View {
                             } label: {
                                 Text("Strawberry")
                                     .font(.system(size: 20, weight: .heavy, design: .rounded))
-                                    .foregroundStyle(.black)
+                                    .foregroundStyle(foregroundColor)
                                     .frame(maxWidth: 350)
                                     .frame(height: 80)
                                     .background(
@@ -100,7 +101,7 @@ struct JarringView: View {
                             } label: {
                                 Text("Blueberries")
                                     .font(.system(size: 20, weight: .heavy, design: .rounded))
-                                    .foregroundStyle(.black)
+                                    .foregroundStyle(foregroundColor)
                                     .frame(maxWidth: 350)
                                     .frame(height: 80)
                                     .background(
@@ -122,7 +123,7 @@ struct JarringView: View {
                             } label: {
                                 Text("Apples")
                                     .font(.system(size: 20, weight: .heavy, design: .rounded))
-                                    .foregroundStyle(.black)
+                                    .foregroundStyle(foregroundColor)
                                     .frame(maxWidth: 350)
                                     .frame(height: 80)
                                     .background(
@@ -140,7 +141,7 @@ struct JarringView: View {
                             } label: {
                                 Text("Pears")
                                     .font(.system(size: 20, weight: .heavy, design: .rounded))
-                                    .foregroundStyle(.black)
+                                    .foregroundStyle(foregroundColor)
                                     .frame(maxWidth: 350)
                                     .frame(height: 80)
                                     .background(

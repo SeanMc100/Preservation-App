@@ -13,6 +13,8 @@ struct BroccoliFreezeView: View {
     @State var foodName: String
     @State var perservationDefinition: PreservationDefinitions = PreservationDefinitions(method: .frozen, imageName: "", symbolName: "", definition: "")
     
+
+    
     @Environment(\.dismiss) private var dismiss
     
     
@@ -83,23 +85,26 @@ struct BroccoliFreezeView: View {
                             
                             // DEFINITION
                             
-                            Text(definitions[method])
+
 
                             
                             VStack(alignment: .leading, spacing: 6) {
                                 
-//                                Text("Definition")
-//                                    .font(.system(size: 15, weight: .bold))
-//                                    .foregroundStyle(.green)
+                                //                                Text("Definition")
+                                //                                    .font(.system(size: 15, weight: .bold))
+                                //                                    .foregroundStyle(.green)
                                 
-                                Text(perservationDefinition.definition)
-                                    .font(.system(size: 15))
-                                    .foregroundStyle(.primary)
+                                DefCardView(method: method)
                             }
-                            .frame(maxWidth: .infinity, alignment: .leading)
-                            .padding(15)
-                            .background(.white)
-                            .clipShape(RoundedRectangle(cornerRadius: 15))
+                                
+//                                Text(definitions[method] ?? "")
+//                                    .font(.system(size: 15))
+//                                    .foregroundStyle(.primary)
+//                            }
+//                            .frame(maxWidth: .infinity, alignment: .leading)
+//                            .padding(15)
+//                            .background(.white)
+//                            .clipShape(RoundedRectangle(cornerRadius: 15))
                             
                             // WHAT YOU NEED
                             

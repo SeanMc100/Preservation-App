@@ -10,6 +10,7 @@ import SwiftUI
 struct FreezingView: View {
     
     @State private var method = "Freezing"
+    private var foregroundColor = Color(.white)
     
     
     var body: some View {
@@ -42,7 +43,7 @@ struct FreezingView: View {
                         } label: {
                             Text("Tomatoes")
                                 .font(.system(size: 20, weight: .heavy, design: .rounded))
-                                .foregroundStyle(.white)
+                                .foregroundStyle(foregroundColor)
                                 .frame(maxWidth: 350)
                                 .frame(height: 80)
                                 .background(
@@ -61,7 +62,7 @@ struct FreezingView: View {
                         } label: {
                             Text("Carrots")
                                 .font(.system(size: 20, weight: .heavy, design: .rounded))
-                                .foregroundStyle(.black)
+                                .foregroundStyle(foregroundColor)
                                 .frame(maxWidth: 350)
                                 .frame(height: 80)
                                 .background(
@@ -82,7 +83,7 @@ struct FreezingView: View {
                         } label: {
                             Text("Strawberry")
                                 .font(.system(size: 20, weight: .heavy, design: .rounded))
-                                .foregroundStyle(.black)
+                                .foregroundStyle(foregroundColor)
                                 .frame(maxWidth: 350)
                                 .frame(height: 80)
                                 .background(
@@ -99,7 +100,7 @@ struct FreezingView: View {
                         } label: {
                             Text("Blueberries")
                                 .font(.system(size: 20, weight: .heavy, design: .rounded))
-                                .foregroundStyle(.black)
+                                .foregroundStyle(foregroundColor)
                                 .frame(maxWidth: 350)
                                 .frame(height: 80)
                                 .background(
@@ -120,7 +121,7 @@ struct FreezingView: View {
                         } label: {
                             Text("Apples")
                                 .font(.system(size: 20, weight: .heavy, design: .rounded))
-                                .foregroundStyle(.black)
+                                .foregroundStyle(foregroundColor)
                                 .frame(maxWidth: 350)
                                 .frame(height: 80)
                                 .background(
@@ -137,7 +138,7 @@ struct FreezingView: View {
                         } label: {
                             Text("Pears")
                                 .font(.system(size: 20, weight: .heavy, design: .rounded))
-                                .foregroundStyle(.black)
+                                .foregroundStyle(foregroundColor)
                                 .frame(maxWidth: 350)
                                 .frame(height: 80)
                                 .background(

@@ -8,11 +8,10 @@
 import Foundation
 
 let definitions: [String: String] = [
-    "Freezing": "this is a description",
-    "Pickling": "pickling description",
-    
+    "Freezing": "A preservation method using temperatures between 0°F or below. ",
+    "Pickling": "Packing food into glass jars and heating them to kill bacteria and create an airtight vacuum seal.",
+    "Sugaring": "A method that extends shelf life by soaking foods in an acidic vinegar solution or a salty brine."
 ]
-
 
 let preservationGuides: [String: (requirements: [String], steps: [String])] = [
         

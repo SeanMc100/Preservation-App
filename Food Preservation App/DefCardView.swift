@@ -8,14 +8,18 @@
 import SwiftUI
 
 struct DefCardView: View {
+    
+    @State var method: String
+    
     var body: some View {
+        
         VStack(alignment: .leading, spacing: 6) {
             
             Text("Definition")
                 .font(.system(size: 20, weight: .bold))
                 .foregroundStyle(.green)
             
-            Text("A preservation method using temperatures between 0°F or below. ")
+            Text(definitions[method] ?? "")
                 .font(.system(size: 15))
                 .foregroundStyle(.primary)
         }
@@ -26,5 +30,5 @@ struct DefCardView: View {
 }
 
 #Preview {
-    DefCardView()
+    DefCardView(method: "Freezing")
 }
