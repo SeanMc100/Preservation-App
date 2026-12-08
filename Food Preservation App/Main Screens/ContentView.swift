@@ -7,8 +7,13 @@ import Playgrounds
 struct ContentView: View {
     
     @Environment(UserLog.self) private var userLog
+    @State private var itemNAME = ""
     @State private var showingSheet = false
-        
+    var oldestFood: Foods? {
+        userLog.foods.min {
+            $0.logDATE < $1.logDATE
+        }
+    }
     var body: some View {
         ZStack {
             Color(red: 246 / 255, green: 251/255, blue: 244/255)
@@ -35,7 +40,55 @@ struct ContentView: View {
                         .bold()
                     Text("Check the Fridge!")
                     
-                    Image("HomeBanner")
+//                    Image("HomeBanner")
+                    Group {
+
+                        if let oldestFood = oldestFood {
+
+                            VStack(alignment: .leading, spacing: 10) {
+
+                                HStack {
+                                    Text("CHECK YOUR FRIDGE")
+                                        .font(.caption.bold())
+
+                                    Spacer()
+
+                                    Image(systemName: "bell.badge.fill")
+                                }
+
+                                Text(oldestFood.itemName)
+                                    .font(.title.bold())
+
+                                Text("Your oldest logged food")
+
+                                Text(
+                                    "Logged: \(oldestFood.logDATE.formatted(date: .abbreviated, time: .omitted))"
+                                )
+                                .font(.caption)
+
+                                Text("Check your fridge and see if it's time to use or preserve this food.")
+                                    .font(.subheadline)
+                            }
+                            .foregroundStyle(Color(red: 40/255, green: 69/255, blue: 47/255))
+                            .padding(18)
+                            .frame(maxWidth: .infinity, minHeight: 190, alignment: .leading)
+                            .background(Color(red: 230/255, green: 240/255, blue: 225/255))
+                            .clipShape(RoundedRectangle(cornerRadius: 22))
+                            .padding()
+
+                        } else {
+
+                            TextField("What's in the Fridge? 🤔", text: $itemNAME)
+                                .font(.title)
+                                .padding()
+                                .foregroundStyle(Color(red: 40/255, green: 69/255, blue: 47/255))
+                                .padding(18)
+                                .frame(maxWidth: .infinity, minHeight: 190, alignment: .leading)
+                                .background(Color(red: 230/255, green: 240/255, blue: 225/255))
+                                .clipShape(RoundedRectangle(cornerRadius: 22))
+                                .padding()
+                        }
+                    }
                     
                     HStack {
                         Text("Recently Logged")

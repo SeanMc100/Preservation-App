@@ -78,7 +78,7 @@ struct PicklingView: View {
                                             }
                     .padding(.horizontal, 20)
                     .padding(.top, 10)
-                    VStack {
+                     
                         NavigationLink {
                             BroccoliFreezeView (method: method, foodName: "Cucumbers")
                         } label: {
@@ -97,7 +97,7 @@ struct PicklingView: View {
                                 .clipShape(RoundedRectangle(cornerRadius: 30))
                         }
                         
-                    }
+                    
                     .padding(.horizontal, 20)
                     .padding(.top, 10)
                     VStack {
