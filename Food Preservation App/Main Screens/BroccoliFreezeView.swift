@@ -96,6 +96,8 @@ struct BroccoliFreezeView: View {
                                 
                                 DefCardView(method: method)
                             }
+                            .foregroundColor(.black)
+
                                 
 //                                Text(definitions[method] ?? "")
 //                                    .font(.system(size: 15))
@@ -114,6 +116,7 @@ struct BroccoliFreezeView: View {
 //                                    .font(.system(size: 12, weight: .bold))
 //                                    .foregroundStyle(green)
                                 CardView(foodName: foodName, method: method, headingText: "")
+                                    .foregroundColor(.black)
                                     .padding()
                                 
                                 //                                ForEach(preservationGuides["\(foodName)-\(method)"]?.requirements ?? [], id:\.self) { food in
@@ -130,7 +133,9 @@ struct BroccoliFreezeView: View {
                             // HOW TO DO IT
                             
                            StepsCardView(foodName: foodName, method: method)
-//                            
+                                .foregroundColor(.black)
+
+//
                             // BOTTOM BUTTON
                             
                             Button {

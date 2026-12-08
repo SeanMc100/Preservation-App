@@ -70,6 +70,8 @@ struct ContentView: View {
                                                     .bold()
                                                     .font(.title3)
                                                     .padding(.top, 6)
+                                                    .foregroundColor(.black)
+
                                                 
                                                 HStack {
                                                     

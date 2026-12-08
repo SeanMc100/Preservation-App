@@ -23,14 +23,14 @@ struct Learn2Preserve: View {
     ]
     
     let foodCatalog = [
-        Foods(itemName: "Carrot"),
+        Foods(itemName: "Carrots"),
         Foods(itemName: "Strawberries"),
         Foods(itemName: "Blueberries"),
         Foods(itemName: "Raspberries"),
         Foods(itemName: "Tomatoes"),
         Foods(itemName: "Cucumbers"),
-        Foods(itemName: "Apple"),
-        Foods(itemName: "Pear")
+        Foods(itemName: "Apples"),
+        Foods(itemName: "Pears")
     ]
     
     let bgColor: Color = Color(red: 255.0 / 255.0, green: 138.0 / 255.0, blue: 31.0 / 255.0)

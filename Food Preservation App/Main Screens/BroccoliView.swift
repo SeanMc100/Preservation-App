@@ -40,8 +40,8 @@ struct BroccoliView: View {
                             BroccoliFreezeView (method: "Freezing", foodName: foodName)
                         } label: {
                             Text("Freeze It!")
-                                .font(.system(size: 30, weight: .heavy, design: .rounded))
-                                .foregroundStyle(.black)
+                                .font(.system(size: 40, weight: .heavy, design: .rounded))
+                                .foregroundStyle(.white)
                                 .frame(maxWidth: 250)
                                 .frame(height: 150)
                                 .background(
@@ -60,8 +60,8 @@ struct BroccoliView: View {
                             BroccoliFreezeView (method: "Pickling", foodName: foodName)
                         } label: {
                             Text("Pickle It!")
-                                .font(.system(size: 30, weight: .heavy, design: .rounded))
-                                .foregroundStyle(.black)
+                                .font(.system(size: 40, weight: .heavy, design: .rounded))
+                                .foregroundStyle(.white)
                                 .frame(maxWidth: 250)
                                 .frame(height: 150)
                                 .background(
@@ -84,8 +84,8 @@ struct BroccoliView: View {
                             BroccoliFreezeView (method: "Sugaring", foodName: foodName)
                         } label: {
                             Text("Jar It!")
-                                .font(.system(size: 30, weight: .heavy, design: .rounded))
-                                .foregroundStyle(.black)
+                                .font(.system(size: 40, weight: .heavy, design: .rounded))
+                                .foregroundStyle(.white)
                                 .frame(maxWidth: 250)
                                 .frame(height: 150)
                                 .background(
