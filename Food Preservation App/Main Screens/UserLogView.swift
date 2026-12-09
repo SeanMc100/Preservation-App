@@ -16,6 +16,7 @@ struct UserLogView: View {
         @State private var logDATE = Date()
         @State private var calendar = Date()
         @Environment(\.dismiss) private var dismiss
+        @FocusState private var isFocused: Bool
 
     
     
@@ -26,11 +27,11 @@ struct UserLogView: View {
                     .ignoresSafeArea()
                 ScrollView {
                     HStack {
-                        Spacer()
                         
-                        Text("Add New Produce")
-                            .font(.custom("Helvetica Light", size: 20))
-                            .padding(.trailing, 100)
+                            Text("Add New Produce")
+                                .font(.custom("Helvetica Light", size: 20))
+                                .bold()
+                                .frame(maxWidth: .infinity, alignment: .center)
 
 //                        Button("Button", systemImage: "plus.circle.fill")
 //                        {
@@ -43,63 +44,115 @@ struct UserLogView: View {
 
                         
                     }
-                    .padding(.trailing,30)
                     .labelStyle(.iconOnly)
                     .frame(maxHeight: .infinity, alignment: .top)
                     VStack {
 
                         TextField("Item Name" , text:$foods.itemName)
-                            .font(.custom("Helvetica Light", size: 15))
+                            .font(.custom("Helvetica Light", size: 20))
                             .padding()
-                        Canvas { context, size in
-                            var path = Path()
-                            path.move(to: CGPoint (x: 16, y: 0))
-                            path.addLine(to: CGPoint(x: size.width - 16, y: 0))
-                            context.stroke(path, with: .color(.black), lineWidth: 6)
+                            .textFieldStyle(.plain)
+                            .frame(maxWidth: .infinity)
+                            .frame(height: 60)
+                            .background(
+                                RoundedRectangle(cornerRadius: 12)
+                                    .fill(.white)
+                                    .stroke(Color.gray, lineWidth: 2)
+                                )
+                            .padding()
+                            .contentShape(Rectangle())
+                            .onTapGesture {
+                                isFocused = true
+                            }
+//                        Canvas { context, size in
+//                            var path = Path()
+//                            path.move(to: CGPoint (x: 16, y: 0))
+//                            path.addLine(to: CGPoint(x: size.width - 16, y: 0))
+//                            context.stroke(path, with: .color(.black), lineWidth: 6)
+//                        }
+//                        .frame(height: 1)
+                        
+                        
+//                        Toggle("Fresh?" , isOn: $foods.fresh)
+//                            .font(.custom("Helvetica Light", size: 20))
+//                            .padding()
+//                        
+//                        Toggle("Frozen?" , isOn: $foods.frozen)
+//                            .font(.custom("Helvetica Light", size: 20))
+//                            .padding()
+//                        
+//                        Toggle("Cooked?" , isOn: $foods.cooked)
+//                            .font(.custom("Helvetica Light", size: 20))
+//                            .padding()
+                        
+                        VStack {
+                            Text ("Set A Reminder")
+                                .font(.custom("Helvetica Bold", size: 20))
+                                .padding(10)
+                                .padding(.bottom, -15)
                         }
-                        .frame(height: 1)
                         
-                        
-                        Toggle("Fresh?" , isOn: $foods.fresh)
-                            .font(.custom("Helvetica Light", size: 20))
-                            .padding()
-                        
-                        Toggle("Frozen?" , isOn: $foods.frozen)
-                            .font(.custom("Helvetica Light", size: 20))
-                            .padding()
-                        
-                        Toggle("Cooked?" , isOn: $foods.cooked)
-                            .font(.custom("Helvetica Light", size: 20))
-                            .padding()
-                        Text ("Set A Reminder")
-                            .font(.custom("Helvetica Bold", size: 20))
-                            .padding()
-                        DatePicker(
-                            "Start Date",
-                            selection: $calendar,
-                            displayedComponents: [.date]
+                        VStack {
+                            
+                            DatePicker(
+                                "Start Date",
+                                selection: $calendar,
+                                displayedComponents: [.date]
+                            )
+                            .datePickerStyle(.graphical)
+                            .tint(Color(red: 255/255, green: 138/255, blue: 31/255))
+                            DatePicker (
+                                "Reminder Time",
+                                selection: $logDATE ,
+                                displayedComponents: [.hourAndMinute]
+                            )
+                            .font(.system(size: 20))
+                            .padding ()
+                        }
+                        .background(
+                            RoundedRectangle(cornerRadius: 12)
+                                .fill(.white)
+                                .stroke(Color.gray, lineWidth: 2)
                         )
-                        .datePickerStyle(.graphical)
-                        .tint(Color(red: 255/255, green: 138/255, blue: 31/255))
-                        DatePicker (
-                            "Reminder Time",
-                            selection: $logDATE ,
-                            displayedComponents: [.hourAndMinute]
-                        )
-                        .padding ()
+                        .padding()
+                        
+                        
                         Toggle("Preserved?" , isOn: $foods.preserved)
                             .font(.custom("Helvetica Light", size: 20))
                             .padding()
-                        TextField("Type of Preservation" , text:$itemNAME)
-                            .font(.custom("Helvetica Light", size: 15))
-                            .padding()
-                        Canvas { context, size in
-                            var path = Path()
-                            path.move(to: CGPoint (x: 16, y: 0))
-                            path.addLine(to: CGPoint(x: size.width - 16, y: 0))
-                            context.stroke(path, with: .color(.black), lineWidth: 6)
+                            .background(
+                                RoundedRectangle(cornerRadius: 12)
+                                    .fill(.white)
+                                    .stroke(Color.gray, lineWidth: 2)
+                            )
+                            .padding(.leading)
+                            .padding(.trailing)
+                        
+                        if foods.preserved == true {
+                            TextField("Type of Preservation" , text:$itemNAME)
+                                .font(.custom("Helvetica Light", size: 20))
+                                .padding()
+                                .textFieldStyle(.plain)
+                                .frame(maxWidth: .infinity)
+                                .frame(height: 60)
+                                .background(
+                                    RoundedRectangle(cornerRadius: 12)
+                                        .fill(.white)
+                                        .stroke(Color.gray, lineWidth: 2)
+                                )
+                                .padding()
+                                .contentShape(Rectangle())
+                                .onTapGesture {
+                                    isFocused = true
+                                }
                         }
-                        .frame(height: 1)
+//                        Canvas { context, size in
+//                            var path = Path()
+//                            path.move(to: CGPoint (x: 16, y: 0))
+//                            path.addLine(to: CGPoint(x: size.width - 16, y: 0))
+//                            context.stroke(path, with: .color(.black), lineWidth: 6)
+//                        }
+//                        .frame(height: 1)
                         Button {
                             
                             if foods.itemName != "" {
@@ -114,6 +167,7 @@ struct UserLogView: View {
                         .tint(Color(red: 255/255, green: 138/255, blue: 31/255))
                         .buttonSizing(.flexible)
                         .frame(maxWidth:350)
+                        .padding(.top, 20)
                     }
                     
                 }
