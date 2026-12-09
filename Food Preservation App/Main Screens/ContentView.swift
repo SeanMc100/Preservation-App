@@ -31,7 +31,7 @@ struct ContentView: View {
                         }
                         .padding(.trailing,30)
                         .labelStyle(.iconOnly)
-                        .font(.largeTitle)
+                        .font(.system(size: 48))
                     }
                     
                     Text("Detroit Fresh")
